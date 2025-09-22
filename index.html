@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Planilha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Planilha de Orientações</h2>
+  <form id="excel-form">
+    <div class="form-group">
+      <label for="titulo">Título:</label>
+      <input type="text" id="titulo" name="titulo" placeholder="Digite o título do cabeçalho" required>
+    </div>
+    <div class="form-group">
+      <label for="orientacao">Auxiliar:</label>
+      <textarea id="orientacao" name="orientacao" rows="4"></textarea>
+    </div>
+    <div id="data-container"></div>
+    <button type="button" id="add-row-btn">Adicionar Nova Linha</button>
+    <button type="submit" id="generate-btn">Gerar Planilha</button>
+  </form>
+
+  <!-- Biblioteca SheetJS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
